@@ -42,7 +42,7 @@ There is no hard move limit and no timer. Stars reward efficient solutions, but 
 
 ## Daily puzzles and saved progress
 
-Campaign and daily boards are built by legal moves from the solved board, so they are solvable. [Room 9](https://halloween-pumpkin-shift.crazy3d.org/?level=9) starts the 4×4 chapter. [Today’s puzzle](https://halloween-pumpkin-shift.crazy3d.org/?mode=daily) follows UTC; [a dated daily link](https://halloween-pumpkin-shift.crazy3d.org/?mode=daily&date=2026-10-31) keeps that exact day.
+Campaign and daily boards are built by legal moves from the solved board, so they are solvable. [Room 9](https://crazy3d.org/embed/halloween-pumpkin-shift/?level=9) starts the 4×4 chapter. [Today’s puzzle](https://crazy3d.org/embed/halloween-pumpkin-shift/?mode=daily) follows UTC; [a dated daily link](https://crazy3d.org/embed/halloween-pumpkin-shift/?mode=daily&date=2026-10-31) keeps that exact day.
 
 The current board, best move counts, stars, and preferences are saved locally. Reloading can restore the current game when no link explicitly requests another board. Undo history lasts for the current session.
 
@@ -60,14 +60,14 @@ The current board, best move counts, stars, and preferences are saved locally. R
 
 Actual game interface in a compact browser iframe. This illustrates the layout; it is not a physical-phone performance test.
 
-[Watch the 24-second introduction](https://halloween-pumpkin-shift.crazy3d.org/intro.html) · [Download the captioned MP4](docs/media/intro.mp4). This silent visual tour is assembled from actual game screenshots, not a continuous gameplay recording. The screenshots and video show captured interface states and may predate later visual refinements.
+[Watch the 24-second introduction](https://crazy3d.org/embed/halloween-pumpkin-shift/intro.html) · [Download the captioned MP4](docs/media/intro.mp4). This silent visual tour is assembled from actual game screenshots, not a continuous gameplay recording. The screenshots and video show captured interface states and may predate later visual refinements.
 
 ## Embed it on your site
 
-Player page: [Play on Crazy3D](https://crazy3d.org/halloween-pumpkin-shift). For embedding, use the direct game URL `https://halloween-pumpkin-shift.crazy3d.org/`, not the Crazy3D page. Keep the iframe example below on the game subdomain.
+Player page: [Play on Crazy3D](https://crazy3d.org/halloween-pumpkin-shift). For embedding, use the direct game URL `https://crazy3d.org/embed/halloween-pumpkin-shift/`, not the Crazy3D page.
 
 ```html
-<iframe src="https://halloween-pumpkin-shift.crazy3d.org/"
+<iframe src="https://crazy3d.org/embed/halloween-pumpkin-shift/"
   title="Pumpkin Shift"
   style="display:block;width:100%;height:654px;border:0"
   allow="fullscreen" allowfullscreen></iframe>
