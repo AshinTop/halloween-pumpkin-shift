@@ -3,7 +3,7 @@
 ## Player page and iframe source / 玩家页面与嵌入地址
 
 - Player page / 玩家页面: [Crazy3D](https://crazy3d.org/halloween-pumpkin-shift)
-- Iframe source / iframe 地址: `https://halloween-pumpkin-shift.crazy3d.org/`
+- Iframe source / iframe 地址: `https://crazy3d.org/embed/halloween-pumpkin-shift/`
 
 Use the game subdomain for iframe embedding, not the Crazy3D player page. 游戏嵌入请使用上面的独立子域名，不要嵌入 Crazy3D 游戏页面。
 
@@ -11,7 +11,7 @@ Use the game subdomain for iframe embedding, not the Crazy3D player page. 游戏
 游戏始终把自身视为有界窗口。推荐对应站点 **2048online.top**，保留主站工具栏，用 iframe 的实际 viewport 计算棋盘尺寸。
 
 ```html
-<iframe src="https://halloween-pumpkin-shift.crazy3d.org/" title="Pumpkin Shift" width="100%" height="654" allow="fullscreen" scrolling="no" style="display:block;border:0"></iframe>
+<iframe src="https://crazy3d.org/embed/halloween-pumpkin-shift/" title="Pumpkin Shift" width="100%" height="654" allow="fullscreen" scrolling="no" style="display:block;border:0"></iframe>
 ```
 
 主站已知桌面游戏区为 **1160×654 CSS px**，手机可能使用 `100dvh`；应扣除主站外部工具栏。不要给此游戏套额外强制竖屏比例。

@@ -42,7 +42,7 @@
 
 ## デイリーと保存
 
-盤面は完成形から合法な手順で混ぜているため、キャンペーンもデイリーも解けます。[部屋 9](https://halloween-pumpkin-shift.crazy3d.org/?level=9) から 4×4 に進みます。[今日のお題](https://halloween-pumpkin-shift.crazy3d.org/?mode=daily) は UTC 基準です。[日付入りリンク](https://halloween-pumpkin-shift.crazy3d.org/?mode=daily&date=2026-10-31) なら、その日の盤面を共有できます。
+盤面は完成形から合法な手順で混ぜているため、キャンペーンもデイリーも解けます。[部屋 9](https://crazy3d.org/embed/halloween-pumpkin-shift/?level=9) から 4×4 に進みます。[今日のお題](https://crazy3d.org/embed/halloween-pumpkin-shift/?mode=daily) は UTC 基準です。[日付入りリンク](https://crazy3d.org/embed/halloween-pumpkin-shift/?mode=daily&date=2026-10-31) なら、その日の盤面を共有できます。
 
 現在の盤面、最少手数、星、設定はブラウザーに保存します。リンクで別の盤面を指定していない場合、再読み込みで途中のゲームを復元できます。取り消し履歴は現在のセッション内だけです。
 
@@ -60,14 +60,14 @@
 
 実際のブラウザーで、小さな iframe 内の画面を撮影しています。画面構成を示す画像であり、実機スマートフォンの性能テストではありません。
 
-[24 秒の紹介動画を見る](https://halloween-pumpkin-shift.crazy3d.org/intro.html) · [字幕付き MP4 をダウンロード](docs/media/intro.mp4)。無音の動画は実際のゲーム画面を並べた紹介で、連続したプレイの録画ではありません。画像や動画は撮影時点の画面を記録しており、その後の演出変更が含まれない場合があります。
+[24 秒の紹介動画を見る](https://crazy3d.org/embed/halloween-pumpkin-shift/intro.html) · [字幕付き MP4 をダウンロード](docs/media/intro.mp4)。無音の動画は実際のゲーム画面を並べた紹介で、連続したプレイの録画ではありません。画像や動画は撮影時点の画面を記録しており、その後の演出変更が含まれない場合があります。
 
 ## 自分のサイトに埋め込む
 
-プレイヤー向けページ：[Crazy3D で遊ぶ](https://crazy3d.org/halloween-pumpkin-shift)。埋め込みには Crazy3D の紹介ページではなく、ゲームの直接 URL `https://halloween-pumpkin-shift.crazy3d.org/` を使用してください。下の iframe 例ではゲームのサブドメインを使用しています。
+プレイヤー向けページ：[Crazy3D で遊ぶ](https://crazy3d.org/halloween-pumpkin-shift)。埋め込みには Crazy3D の紹介ページではなく、ゲームの直接 URL `https://crazy3d.org/embed/halloween-pumpkin-shift/` を使用してください。
 
 ```html
-<iframe src="https://halloween-pumpkin-shift.crazy3d.org/"
+<iframe src="https://crazy3d.org/embed/halloween-pumpkin-shift/"
   title="Pumpkin Shift"
   style="display:block;width:100%;height:654px;border:0"
   allow="fullscreen" allowfullscreen></iframe>

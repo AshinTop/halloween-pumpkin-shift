@@ -42,7 +42,7 @@ No hay cuenta atrás ni límite obligatorio de movimientos. Las estrellas premia
 
 ## Reto diario y progreso
 
-Los tableros se generan mediante movimientos legales desde la posición resuelta, así que tienen solución. La [habitación 9](https://halloween-pumpkin-shift.crazy3d.org/?level=9) inicia el capítulo de 4×4. El [reto de hoy](https://halloween-pumpkin-shift.crazy3d.org/?mode=daily) utiliza UTC; un [enlace con fecha](https://halloween-pumpkin-shift.crazy3d.org/?mode=daily&date=2026-10-31) conserva ese día.
+Los tableros se generan mediante movimientos legales desde la posición resuelta, así que tienen solución. La [habitación 9](https://crazy3d.org/embed/halloween-pumpkin-shift/?level=9) inicia el capítulo de 4×4. El [reto de hoy](https://crazy3d.org/embed/halloween-pumpkin-shift/?mode=daily) utiliza UTC; un [enlace con fecha](https://crazy3d.org/embed/halloween-pumpkin-shift/?mode=daily&date=2026-10-31) conserva ese día.
 
 El tablero actual, las mejores marcas, las estrellas y las preferencias se guardan en el navegador. Recargar puede recuperar la partida si el enlace no solicita otra. El historial para deshacer solo dura durante la sesión.
 
@@ -60,14 +60,14 @@ El tablero actual, las mejores marcas, las estrellas y las preferencias se guard
 
 Interfaz real capturada en un iframe compacto del navegador. Ilustra la distribución de los controles; no es una prueba de rendimiento en un teléfono físico.
 
-[Ver la introducción de 24 segundos](https://halloween-pumpkin-shift.crazy3d.org/intro.html) · [Descargar el MP4 con subtítulos](docs/media/intro.mp4). Este vídeo silencioso está montado con capturas reales del juego, no con una partida grabada de forma continua. Las imágenes reflejan la interfaz del momento de la captura y pueden ser anteriores a mejoras visuales posteriores.
+[Ver la introducción de 24 segundos](https://crazy3d.org/embed/halloween-pumpkin-shift/intro.html) · [Descargar el MP4 con subtítulos](docs/media/intro.mp4). Este vídeo silencioso está montado con capturas reales del juego, no con una partida grabada de forma continua. Las imágenes reflejan la interfaz del momento de la captura y pueden ser anteriores a mejoras visuales posteriores.
 
 ## Añádelo a tu sitio
 
-Página para jugar: [Jugar en Crazy3D](https://crazy3d.org/halloween-pumpkin-shift). Para incrustar el juego, utiliza la URL directa `https://halloween-pumpkin-shift.crazy3d.org/`, no la página de Crazy3D. El ejemplo de iframe de abajo conserva el subdominio del juego.
+Página para jugar: [Jugar en Crazy3D](https://crazy3d.org/halloween-pumpkin-shift). Para incrustar el juego, utiliza la URL directa `https://crazy3d.org/embed/halloween-pumpkin-shift/`, no la página de Crazy3D. El ejemplo de iframe de abajo
 
 ```html
-<iframe src="https://halloween-pumpkin-shift.crazy3d.org/"
+<iframe src="https://crazy3d.org/embed/halloween-pumpkin-shift/"
   title="Pumpkin Shift"
   style="display:block;width:100%;height:654px;border:0"
   allow="fullscreen" allowfullscreen></iframe>
